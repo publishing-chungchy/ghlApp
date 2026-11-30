@@ -229,13 +229,13 @@ $(document).ready(function () {
 
     $list.find("li > button").removeClass("act");
     $list.find("li > span.selected:not(.now)").remove();
-    $list.find("li > span.now").removeClass("selected").text("My Level");
+    $list.find("li > span.now").removeClass("selected");
 
     $li.children("button").addClass("act");
     if ($li.children("span.now").length) {
-      $li.children("span.now").addClass("selected").text("Selected");
+      $li.children("span.now").addClass("selected");
     } else {
-      $li.append('<span class="selected">Selected</span>');
+      $li.append('<span class="selected"></span>');
     }
   });
 
