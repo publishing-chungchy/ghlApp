@@ -607,7 +607,7 @@
   min-width: 0;
 }
 
-.library.assignment .title {
+.library.assignment.detail .title {
   font-family: "Fredoka";
   font-size: 2.4rem;
 }
