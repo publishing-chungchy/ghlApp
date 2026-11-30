@@ -607,12 +607,12 @@
   min-width: 0;
 }
 
-.library.assignment .data-wrap .title {
+.library.assignment.detail .title {
   font-family: "Fredoka";
   font-size: 2.4rem;
 }
 
-.library.assignment .box-list .data-wrap .title {
+.library.assignment .box-list .title {
   width: calc(100% - 24px);
   overflow: hidden;
   white-space: nowrap;
@@ -665,10 +665,14 @@
 
 /*** library - assignment - detail ***/
 .library.assignment.detail .con .data-wrap {
-  padding: 0 15px;
+  flex-direction: row;
+  justify-content: flex-end;
+  padding: 15px;
+  padding-bottom: 0;
   border-top-left-radius: 15px;
   border-top-right-radius: 15px;
   background: linear-gradient(rgb(var(--color-white)), rgb(var(--color-white) / 0));
+  font-size: 1.4rem;
 }
 
 .library.assignment.detail .con .data-wrap .title,
@@ -741,6 +745,10 @@
   background-repeat: no-repeat;
   background-position: center;
   background-size: 100%;
+}
+
+.library.assignment.detail .con .tab-contents ul.thinking li::before{
+  display: none;
 }
 
 .library.assignment.detail .con .tab-contents ul li.correct {
@@ -1044,7 +1052,7 @@
   background-image: url(../../../images/icn-level27-30.svg);
 }
 
-.mypage.myprofile .profile-options .myLevel .flex li[class*="lv"] > button:disabled {
+.mypage.myprofile .profile-options .myLevel .flex li[class*="lv"] > button.gray {
   background-image: url(../../../images/icn-level-gray.svg);
   opacity: 0.5;
 }
@@ -1056,11 +1064,29 @@
   left: 50%;
   display: flex;
   justify-content: center;
+}
+
+.mypage.myprofile .profile-options .myLevel .flex li span::before{
+  content: "";
+  width: 100%;
+  height: 100%;
   padding: 6px 12px;
   border-radius: 100px;
+  font-weight: 600;
+  white-space: nowrap;
+  backdrop-filter: blur(5px);
+}
+
+.mypage.myprofile .profile-options .myLevel .flex li span.now::before{
+  content: "My Level";
+  background-color: rgb(var(--color-main) / 0.5);
+  color: rgb(var(--color-font));
+}
+
+.mypage.myprofile .profile-options .myLevel .flex li span.selected::before{
+  content: "Selected";
   background-color: #ff0000;
   color: rgb(var(--color-white));
-  font-weight: 600;
 }
 
 .mypage.myprofile > .con > div.btn-wrap .btn {
@@ -2712,6 +2738,10 @@ body:has(.certificate-view) {
   color: rgb(var(--color-font-gray));
   background: none;
   box-shadow: none;
+}
+
+.bookinfo .inner .activity-wrap .btn-wrap .btn.disabled{
+  pointer-events: inherit;
 }
 
 .bookinfo .inner .activity-wrap .btn-wrap .btn.btn-noStyle {

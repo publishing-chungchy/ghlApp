@@ -222,10 +222,21 @@ $(document).ready(function () {
   });
 
   // 레벨 선택
-  $(".myLevel .flex li button").click(function () {
-    $(this).closest(".flex").find("li > button").removeClass("act");
-    $(this).closest(".flex").find("li > button + span").remove();
-    $(this).addClass("act").after("<span>Now</span>");
+  $(".myLevel .flex li").click(function () {
+    const $li = $(this);
+    const $list = $li.closest(".flex");
+    if ($li.children("button").is(":disabled")) return;
+
+    $list.find("li > button").removeClass("act");
+    $list.find("li > span.selected:not(.now)").remove();
+    $list.find("li > span.now").removeClass("selected");
+
+    $li.children("button").addClass("act");
+    if ($li.children("span.now").length) {
+      $li.children("span.now").addClass("selected");
+    } else {
+      $li.append('<span class="selected"></span>');
+    }
   });
 
   // My Profile: 최초 선택 항목 외의 항목 클릭 후 Save 버튼 고정 노출

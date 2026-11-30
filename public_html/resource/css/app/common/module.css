@@ -1445,6 +1445,8 @@ li.nothing > img {
 }
 
 .user-profile img {
+  width: 100%;
+  height: 100%;
   object-fit: cover;
 }
 
@@ -1543,7 +1545,41 @@ li.nothing > img {
 }
 
 .chara .flex li .btn img {
+  width: 100%;
+  max-width: 54px;
+  aspect-ratio: 1/1;
   border-radius: 100px;
+}
+
+.chara .flex li.lock .btn{
+  position: relative;
+  pointer-events: none;
+  overflow: hidden;
+  transform: translate3d(0);
+}
+
+.chara .flex li.lock .btn::before{
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0,0,0,0.4);
+  backdrop-filter: blur(2px);
+}
+
+.chara .flex li.lock .btn::after{
+  content: "";
+  position: absolute;
+  transform: translate(-50%,-50%);
+  top: 50%;
+  left: 50%;
+  width: 42px;
+  aspect-ratio: 1/1;
+  background-image: url(../../../images/avatar-lock.svg);
+  background-repeat: no-repeat;
+  background-size: 100%;
 }
 /* character end */
 
