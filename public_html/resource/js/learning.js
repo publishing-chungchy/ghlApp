@@ -512,10 +512,10 @@ $(document).ready(function () {
 
   // 학습 공통: 상단 X 클릭 시 나가기 팝업 노출, 팝업 X / No 클릭 시 닫힘
   $(".wrap > .top .btn-close").on("click", function () {
-    $(this).closest(".wrap").find(".dimmed:has(.popup-exit)").addClass("act");
+    $(this).closest(".wrap").find(".dimmed:has(.popup)").addClass("act");
   });
 
-  $(".dimmed .top .btn-close, .popup-exit .btn-no").on("click", function () {
+  $(".dimmed .top .btn-close, .popup .btn-no").on("click", function () {
     $(this).closest(".dimmed").removeClass("act");
   });
 
@@ -525,7 +525,7 @@ $(document).ready(function () {
   try {
     learningReturn = window.sessionStorage.getItem("learningReturn");
   } catch (err) {}
-  $(".popup-exit .btn-ok").attr("href", learningReturn || "../01main.html");
+  $(".popup .btn-ok").attr("href", learningReturn || "../01main.html");
 
   // 학습 완료 팝업 추천 도서: 이전 경로 없는 뷰어 진입 → 뷰어 뒤로가기 시 메인으로 이동하도록 저장된 경로 삭제
   $(".popup-done .recommend .btn-read").on("click", function () {

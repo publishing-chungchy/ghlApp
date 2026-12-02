@@ -365,45 +365,15 @@ $(document).ready(function () {
   const $notice = $(".notice-wrap");
   if ($notice.length) {
     $notice.each(function () {
-      const notice = this;
-      let animation;
-      const collapsed = {
-        height: "0px",
-        paddingTop: "0px",
-        paddingBottom: "0px",
-        marginBottom: "0px",
-        borderTopWidth: "0px",
-        borderBottomWidth: "0px",
-        opacity: 0,
-      };
+      const $this = $(this).hide();
 
-      const animateNotice = function (open) {
-        if (open) notice.classList.add("act");
-        const style = window.getComputedStyle(notice);
-        const current = {};
-        Object.keys(collapsed).forEach(function (property) {
-          current[property] = style[property];
-        });
-        if (animation) animation.cancel();
-
-        animation = notice.animate(open ? [collapsed, current] : [current, collapsed], { duration: 300 });
-        notice.classList.add("animating");
-        animation.onfinish = function () {
-          if (!open) notice.classList.remove("act");
-          notice.classList.remove("animating");
-          animation = null;
-        };
-      };
-
-      $(notice)
-        .find(".btn-close")
-        .click(function () {
-          animateNotice(false);
-        });
+      $this.find(".btn-close").click(function () {
+        $this.stop(true).slideUp(300);
+      });
 
       const showNotice = function () {
         window.setTimeout(function () {
-          animateNotice(true);
+          $this.slideDown(300);
         }, 800);
       };
 
