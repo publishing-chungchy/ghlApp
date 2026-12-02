@@ -4,8 +4,8 @@
   font-display: swap;
   src:
     local("Montserrat Black"),
-    url("../../../fonts/Montserrat-Black.woff2") format("woff2"),
-    url("../../../fonts/Montserrat-Black.woff") format("woff");
+    url("../../../fonts/app/v1/Montserrat-Black.woff2") format("woff2"),
+    url("../../../fonts/app/v1/Montserrat-Black.woff") format("woff");
 }
 
 @font-face {
@@ -14,8 +14,8 @@
   font-display: swap;
   src:
     local("Montserrat ExtraBold"),
-    url("../../../fonts/Montserrat-ExtraBold.woff2") format("woff2"),
-    url("../../../fonts/Montserrat-ExtraBold.woff") format("woff");
+    url("../../../fonts/app/v1/Montserrat-ExtraBold.woff2") format("woff2"),
+    url("../../../fonts/app/v1/Montserrat-ExtraBold.woff") format("woff");
 }
 
 @font-face {
@@ -24,8 +24,8 @@
   font-display: swap;
   src:
     local("Montserrat Bold"),
-    url("../../../fonts/Montserrat-Bold.woff2") format("woff2"),
-    url("../../../fonts/Montserrat-Bold.woff") format("woff");
+    url("../../../fonts/app/v1/Montserrat-Bold.woff2") format("woff2"),
+    url("../../../fonts/app/v1/Montserrat-Bold.woff") format("woff");
 }
 
 @font-face {
@@ -34,8 +34,8 @@
   font-display: swap;
   src:
     local("Montserrat SemiBold"),
-    url("../../../fonts/Montserrat-SemiBold.woff2") format("woff2"),
-    url("../../../fonts/Montserrat-SemiBold.woff") format("woff");
+    url("../../../fonts/app/v1/Montserrat-SemiBold.woff2") format("woff2"),
+    url("../../../fonts/app/v1/Montserrat-SemiBold.woff") format("woff");
 }
 
 @font-face {
@@ -44,8 +44,8 @@
   font-display: swap;
   src:
     local("Montserrat Medium"),
-    url("../../../fonts/Montserrat-Medium.woff2") format("woff2"),
-    url("../../../fonts/Montserrat-Medium.woff") format("woff");
+    url("../../../fonts/app/v1/Montserrat-Medium.woff2") format("woff2"),
+    url("../../../fonts/app/v1/Montserrat-Medium.woff") format("woff");
 }
 
 @font-face {
@@ -54,8 +54,8 @@
   font-display: swap;
   src:
     local("Montserrat Regular"),
-    url("../../../fonts/Montserrat-Regular.woff2") format("woff2"),
-    url("../../../fonts/Montserrat-Regular.woff") format("woff");
+    url("../../../fonts/app/v1/Montserrat-Regular.woff2") format("woff2"),
+    url("../../../fonts/app/v1/Montserrat-Regular.woff") format("woff");
 }
 
 @font-face {
@@ -64,8 +64,8 @@
   font-display: swap;
   src:
     local("Montserrat Light"),
-    url("../../../fonts/Montserrat-Light.woff2") format("woff2"),
-    url("../../../fonts/Montserrat-Light.woff") format("woff");
+    url("../../../fonts/app/v1/Montserrat-Light.woff2") format("woff2"),
+    url("../../../fonts/app/v1/Montserrat-Light.woff") format("woff");
 }
 
 @font-face {
@@ -74,8 +74,8 @@
   font-display: swap;
   src:
     local("Montserrat ExtraLight"),
-    url("../../../fonts/Montserrat-ExtraLight.woff2") format("woff2"),
-    url("../../../fonts/Montserrat-ExtraLight.woff") format("woff");
+    url("../../../fonts/app/v1/Montserrat-ExtraLight.woff2") format("woff2"),
+    url("../../../fonts/app/v1/Montserrat-ExtraLight.woff") format("woff");
 }
 
 @font-face {
@@ -84,8 +84,8 @@
   font-display: swap;
   src:
     local("Fredoka Bold"),
-    url("../../../fonts/Fredoka-Bold.woff2") format("woff2"),
-    url("../../../fonts/Fredoka-Bold.woff") format("woff");
+    url("../../../fonts/app/v1/Fredoka-Bold.woff2") format("woff2"),
+    url("../../../fonts/app/v1/Fredoka-Bold.woff") format("woff");
 }
 
 @font-face {
@@ -94,8 +94,8 @@
   font-display: swap;
   src:
     local("Fredoka SemiBold"),
-    url("../../../fonts/Fredoka-SemiBold.woff2") format("woff2"),
-    url("../../../fonts/Fredoka-SemiBold.woff") format("woff");
+    url("../../../fonts/app/v1/Fredoka-SemiBold.woff2") format("woff2"),
+    url("../../../fonts/app/v1/Fredoka-SemiBold.woff") format("woff");
 }
 
 @font-face {
@@ -104,8 +104,8 @@
   font-display: swap;
   src:
     local("Fredoka Medium"),
-    url("../../../fonts/Fredoka-Medium.woff2") format("woff2"),
-    url("../../../fonts/Fredoka-Medium.woff") format("woff");
+    url("../../../fonts/app/v1/Fredoka-Medium.woff2") format("woff2"),
+    url("../../../fonts/app/v1/Fredoka-Medium.woff") format("woff");
 }
 
 @font-face {
@@ -114,8 +114,8 @@
   font-display: swap;
   src:
     local("Fredoka Regular"),
-    url("../../../fonts/Fredoka-Regular.woff2") format("woff2"),
-    url("../../../fonts/Fredoka-Regular.woff") format("woff");
+    url("../../../fonts/app/v1/Fredoka-Regular.woff2") format("woff2"),
+    url("../../../fonts/app/v1/Fredoka-Regular.woff") format("woff");
 }
 
 @font-face {
@@ -124,8 +124,8 @@
   font-display: swap;
   src:
     local("Fredoka Light"),
-    url("../../../fonts/Fredoka-Light.woff2") format("woff2"),
-    url("../../../fonts/Fredoka-Light.woff") format("woff2");
+    url("../../../fonts/app/v1/Fredoka-Light.woff2") format("woff2"),
+    url("../../../fonts/app/v1/Fredoka-Light.woff") format("woff2");
 }
 
 :root {
@@ -616,7 +616,7 @@ label.label-check .checkBox {
   justify-content: center;
   width: 20px;
   height: 20px;
-  background-image: url("../../../images/icn-check.svg");
+  background-image: url("../../../images/app/v1/icn-check.svg");
   background-size: 100%;
   background-position: center;
 }
@@ -627,7 +627,7 @@ label.label-tag:has(input[type="checkbox"]:checked) {
 }
 
 label.label-check input[type="checkbox"]:checked + .checkBox {
-  background-image: url("../../../images/icn-check+act.svg");
+  background-image: url("../../../images/app/v1/icn-check+act.svg");
 }
 
 .check-box {
@@ -689,7 +689,7 @@ label.check-box.pill:has(input:checked) {
   left: 50%;
   width: 14px;
   height: 14px;
-  background-image: url(../../../images/icn-check.svg);
+  background-image: url(../../../images/app/v1/icn-check.svg);
   background-position: center;
   background-size: 100%;
   background-repeat: no-repeat;
@@ -708,7 +708,7 @@ label.check-box.pill div {
 }
 
 .check-box:not([class*="category"]):has(input:checked) div::before {
-  background-image: url(../../../images/icn-check+act.svg);
+  background-image: url(../../../images/app/v1/icn-check+act.svg);
   opacity: 1;
 }
 
@@ -718,7 +718,7 @@ label.check-box.pill:has(input:checked) div {
 }
 
 .check-box.pill:has(input:checked) div::before {
-  background-image: url(../../../images/icn-check+black.svg);
+  background-image: url(../../../images/app/v1/icn-check+black.svg);
 }
 
 .check-box:has(input:checked) p {
@@ -779,8 +779,8 @@ label[class*="category"] div::before {
 }
 
 label.category-school div::before {
-  -webkit-mask-image: url(../../../images/icn-category-school.svg);
-  mask-image: url(../../../images/icn-category-school.svg);
+  -webkit-mask-image: url(../../../images/app/v1/icn-category-school.svg);
+  mask-image: url(../../../images/app/v1/icn-category-school.svg);
 }
 
 .check-box[class*="category"]:has(input:checked) div::before {
@@ -788,48 +788,48 @@ label.category-school div::before {
 }
 
 label.category-animals div::before {
-  -webkit-mask-image: url(../../../images/icn-category-animals.svg);
-  mask-image: url(../../../images/icn-category-animals.svg);
+  -webkit-mask-image: url(../../../images/app/v1/icn-category-animals.svg);
+  mask-image: url(../../../images/app/v1/icn-category-animals.svg);
 }
 
 label.category-people div::before {
-  -webkit-mask-image: url(../../../images/icn-category-people.svg);
-  mask-image: url(../../../images/icn-category-people.svg);
+  -webkit-mask-image: url(../../../images/app/v1/icn-category-people.svg);
+  mask-image: url(../../../images/app/v1/icn-category-people.svg);
 }
 
 label.category-sports div::before {
-  -webkit-mask-image: url(../../../images/icn-category-sports.svg);
-  mask-image: url(../../../images/icn-category-sports.svg);
+  -webkit-mask-image: url(../../../images/app/v1/icn-category-sports.svg);
+  mask-image: url(../../../images/app/v1/icn-category-sports.svg);
 }
 
 label.category-art div::before {
-  -webkit-mask-image: url(../../../images/icn-category-art.svg);
-  mask-image: url(../../../images/icn-category-art.svg);
+  -webkit-mask-image: url(../../../images/app/v1/icn-category-art.svg);
+  mask-image: url(../../../images/app/v1/icn-category-art.svg);
 }
 
 label.category-family div::before {
-  -webkit-mask-image: url(../../../images/icn-category-family.svg);
-  mask-image: url(../../../images/icn-category-family.svg);
+  -webkit-mask-image: url(../../../images/app/v1/icn-category-family.svg);
+  mask-image: url(../../../images/app/v1/icn-category-family.svg);
 }
 
 label.category-science div::before {
-  -webkit-mask-image: url(../../../images/icn-category-science.svg);
-  mask-image: url(../../../images/icn-category-science.svg);
+  -webkit-mask-image: url(../../../images/app/v1/icn-category-science.svg);
+  mask-image: url(../../../images/app/v1/icn-category-science.svg);
 }
 
 label.category-community div::before {
-  -webkit-mask-image: url(../../../images/icn-category-community.svg);
-  mask-image: url(../../../images/icn-category-community.svg);
+  -webkit-mask-image: url(../../../images/app/v1/icn-category-community.svg);
+  mask-image: url(../../../images/app/v1/icn-category-community.svg);
 }
 
 label.category-health div::before {
-  -webkit-mask-image: url(../../../images/icn-category-health.svg);
-  mask-image: url(../../../images/icn-category-health.svg);
+  -webkit-mask-image: url(../../../images/app/v1/icn-category-health.svg);
+  mask-image: url(../../../images/app/v1/icn-category-health.svg);
 }
 
 label.category-fun div::before {
-  -webkit-mask-image: url(../../../images/icn-category-fun.svg);
-  mask-image: url(../../../images/icn-category-fun.svg);
+  -webkit-mask-image: url(../../../images/app/v1/icn-category-fun.svg);
+  mask-image: url(../../../images/app/v1/icn-category-fun.svg);
 }
 
 .category-wrap label.pill {
@@ -847,109 +847,109 @@ label.category-fun div::before {
 }
 
 label.category-animation div::before {
-  -webkit-mask-image: url(../../../images/icn-category-animation.svg);
-  mask-image: url(../../../images/icn-category-animation.svg);
+  -webkit-mask-image: url(../../../images/app/v1/icn-category-animation.svg);
+  mask-image: url(../../../images/app/v1/icn-category-animation.svg);
 }
 
 label.category-tinkergarten div::before {
-  -webkit-mask-image: url(../../../images/icn-category-tinkergarten.svg);
-  mask-image: url(../../../images/icn-category-tinkergarten.svg);
+  -webkit-mask-image: url(../../../images/app/v1/icn-category-tinkergarten.svg);
+  mask-image: url(../../../images/app/v1/icn-category-tinkergarten.svg);
 }
 
 label.category-dyk div::before {
-  -webkit-mask-image: url(../../../images/icn-category-dyk.svg);
-  mask-image: url(../../../images/icn-category-dyk.svg);
+  -webkit-mask-image: url(../../../images/app/v1/icn-category-dyk.svg);
+  mask-image: url(../../../images/app/v1/icn-category-dyk.svg);
 }
 
 label.category-wai div::before {
-  -webkit-mask-image: url(../../../images/icn-category-wai.svg);
-  mask-image: url(../../../images/icn-category-wai.svg);
+  -webkit-mask-image: url(../../../images/app/v1/icn-category-wai.svg);
+  mask-image: url(../../../images/app/v1/icn-category-wai.svg);
 }
 
 label.category-brain div::before {
-  -webkit-mask-image: url(../../../images/icn-category-brain.svg);
-  mask-image: url(../../../images/icn-category-brain.svg);
+  -webkit-mask-image: url(../../../images/app/v1/icn-category-brain.svg);
+  mask-image: url(../../../images/app/v1/icn-category-brain.svg);
 }
 
 label.category-kids div::before {
-  -webkit-mask-image: url(../../../images/icn-category-kids.svg);
-  mask-image: url(../../../images/icn-category-kids.svg);
+  -webkit-mask-image: url(../../../images/app/v1/icn-category-kids.svg);
+  mask-image: url(../../../images/app/v1/icn-category-kids.svg);
 }
 
 label.category-make div::before {
-  -webkit-mask-image: url(../../../images/icn-category-make.svg);
-  mask-image: url(../../../images/icn-category-make.svg);
+  -webkit-mask-image: url(../../../images/app/v1/icn-category-make.svg);
+  mask-image: url(../../../images/app/v1/icn-category-make.svg);
 }
 
 /* SDG */
 label.category-zero-hunger div::before {
-  -webkit-mask-image: url(../../../images/contents-sdg-ZH.svg);
-  mask-image: url(../../../images/contents-sdg-ZH.svg);
+  -webkit-mask-image: url(../../../images/app/v1/contents-sdg-ZH.svg);
+  mask-image: url(../../../images/app/v1/contents-sdg-ZH.svg);
 }
 
 label.category-good-health-well-being div::before {
-  -webkit-mask-image: url(../../../images/contents-sdg-GHWB.svg);
-  mask-image: url(../../../images/contents-sdg-GHWB.svg);
+  -webkit-mask-image: url(../../../images/app/v1/contents-sdg-GHWB.svg);
+  mask-image: url(../../../images/app/v1/contents-sdg-GHWB.svg);
 }
 
 label.category-quality-education div::before {
-  -webkit-mask-image: url(../../../images/contents-sdg-QE.svg);
-  mask-image: url(../../../images/contents-sdg-QE.svg);
+  -webkit-mask-image: url(../../../images/app/v1/contents-sdg-QE.svg);
+  mask-image: url(../../../images/app/v1/contents-sdg-QE.svg);
 }
 
 label.category-affordable-clean-energy div::before {
-  -webkit-mask-image: url(../../../images/contents-sdg-AC.svg);
-  mask-image: url(../../../images/contents-sdg-AC.svg);
+  -webkit-mask-image: url(../../../images/app/v1/contents-sdg-AC.svg);
+  mask-image: url(../../../images/app/v1/contents-sdg-AC.svg);
 }
 
 label.category-decent-work-economic-growth div::before {
-  -webkit-mask-image: url(../../../images/contents-sdg-DE.svg);
-  mask-image: url(../../../images/contents-sdg-DE.svg);
+  -webkit-mask-image: url(../../../images/app/v1/contents-sdg-DE.svg);
+  mask-image: url(../../../images/app/v1/contents-sdg-DE.svg);
 }
 
 label.category-industry-innovation-infrastructure div::before {
-  -webkit-mask-image: url(../../../images/contents-sdg-II.svg);
-  mask-image: url(../../../images/contents-sdg-II.svg);
+  -webkit-mask-image: url(../../../images/app/v1/contents-sdg-II.svg);
+  mask-image: url(../../../images/app/v1/contents-sdg-II.svg);
 }
 
 label.category-reduced-inequalities div::before {
-  -webkit-mask-image: url(../../../images/contents-sdg-RI.svg);
-  mask-image: url(../../../images/contents-sdg-RI.svg);
+  -webkit-mask-image: url(../../../images/app/v1/contents-sdg-RI.svg);
+  mask-image: url(../../../images/app/v1/contents-sdg-RI.svg);
 }
 
 label.category-sustainable-cities-communities div::before {
-  -webkit-mask-image: url(../../../images/contents-sdg-SC.svg);
-  mask-image: url(../../../images/contents-sdg-SC.svg);
+  -webkit-mask-image: url(../../../images/app/v1/contents-sdg-SC.svg);
+  mask-image: url(../../../images/app/v1/contents-sdg-SC.svg);
 }
 
 label.category-responsible-consumption-production div::before {
-  -webkit-mask-image: url(../../../images/contents-sdg-RP.svg);
-  mask-image: url(../../../images/contents-sdg-RP.svg);
+  -webkit-mask-image: url(../../../images/app/v1/contents-sdg-RP.svg);
+  mask-image: url(../../../images/app/v1/contents-sdg-RP.svg);
 }
 
 label.category-climate-action div::before {
-  -webkit-mask-image: url(../../../images/contents-sdg-CA.svg);
-  mask-image: url(../../../images/contents-sdg-CA.svg);
+  -webkit-mask-image: url(../../../images/app/v1/contents-sdg-CA.svg);
+  mask-image: url(../../../images/app/v1/contents-sdg-CA.svg);
 }
 
 label.category-life-below-water div::before {
-  -webkit-mask-image: url(../../../images/contents-sdg-LBW.svg);
-  mask-image: url(../../../images/contents-sdg-LBW.svg);
+  -webkit-mask-image: url(../../../images/app/v1/contents-sdg-LBW.svg);
+  mask-image: url(../../../images/app/v1/contents-sdg-LBW.svg);
 }
 
 label.category-life-on-land div::before {
-  -webkit-mask-image: url(../../../images/contents-sdg-LOL.svg);
-  mask-image: url(../../../images/contents-sdg-LOL.svg);
+  -webkit-mask-image: url(../../../images/app/v1/contents-sdg-LOL.svg);
+  mask-image: url(../../../images/app/v1/contents-sdg-LOL.svg);
 }
 
 label.category-peace-justice-strong-institutions div::before {
-  -webkit-mask-image: url(../../../images/contents-sdg-PJS.svg);
-  mask-image: url(../../../images/contents-sdg-PJS.svg);
+  -webkit-mask-image: url(../../../images/app/v1/contents-sdg-PJS.svg);
+  mask-image: url(../../../images/app/v1/contents-sdg-PJS.svg);
 }
 
 label.category-partnerships-for-the-goals div::before {
-  -webkit-mask-image: url(../../../images/contents-sdg-RF.svg);
-  mask-image: url(../../../images/contents-sdg-RF.svg);
+  -webkit-mask-image: url(../../../images/app/v1/contents-sdg-RF.svg);
+  mask-image: url(../../../images/app/v1/contents-sdg-RF.svg);
 }
 
 /* SDG: 아이콘을 우측에 크게 반투명 배치 (색상은 기본/선택 상태 공통 규칙 유지) */
@@ -992,7 +992,7 @@ label.category-partnerships-for-the-goals div::before {
   right: 14px;
   width: 14px;
   height: 14px;
-  background-image: url(../../../images/icn-menuArrow.svg);
+  background-image: url(../../../images/app/v1/icn-menuArrow.svg);
   background-size: 100%;
   transition: var(--duration);
 }
@@ -1456,7 +1456,7 @@ li.nothing > img {
   justify-content: center;
   width: 24px;
   height: 24px;
-  background-image: url("../../../images/icn-level-gray.svg");
+  background-image: url("../../../images/app/v1/icn-level-gray.svg");
   background-size: contain;
   font-size: 1.3rem;
   color: rgb(var(--color-white));
@@ -1464,27 +1464,27 @@ li.nothing > img {
 }
 
 .wrap.lv1_2 .mylevel-number {
-  background-image: url("../../../images/icn-level1-2.svg");
+  background-image: url("../../../images/app/v1/icn-level1-2.svg");
 }
 
 .wrap.lv3_8 .mylevel-number {
-  background-image: url("../../../images/icn-level3-8.svg");
+  background-image: url("../../../images/app/v1/icn-level3-8.svg");
 }
 
 .wrap.lv9_14 .mylevel-number {
-  background-image: url("../../../images/icn-level9-14.svg");
+  background-image: url("../../../images/app/v1/icn-level9-14.svg");
 }
 
 .wrap.lv15_20 .mylevel-number {
-  background-image: url("../../../images/icn-level15-20.svg");
+  background-image: url("../../../images/app/v1/icn-level15-20.svg");
 }
 
 .wrap.lv21_26 .mylevel-number {
-  background-image: url("../../../images/icn-level21-26.svg");
+  background-image: url("../../../images/app/v1/icn-level21-26.svg");
 }
 
 .wrap.lv27_30 .mylevel-number {
-  background-image: url("../../../images/icn-level27-30.svg");
+  background-image: url("../../../images/app/v1/icn-level27-30.svg");
 }
 /* user profile end */
 
@@ -1507,7 +1507,7 @@ li.nothing > img {
   bottom: -8px;
   width: 16px;
   height: 8px;
-  background-image: url("../../../images/img-speechBubble.svg");
+  background-image: url("../../../images/app/v1/img-speechBubble.svg");
   background-repeat: no-repeat;
   background-position: center;
   background-size: 100%;
@@ -1577,7 +1577,7 @@ li.nothing > img {
   left: 50%;
   width: 42px;
   aspect-ratio: 1/1;
-  background-image: url(../../../images/avatar-lock.svg);
+  background-image: url(../../../images/app/v1/avatar-lock.svg);
   background-repeat: no-repeat;
   background-size: 100%;
 }

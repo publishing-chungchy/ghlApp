@@ -7,9 +7,9 @@
   <title>Document</title>
 
 
-  <script src="../public_html/resource/js/jquery-1.11.1.min.js"></script>
-  <script src="../public_html/resource/js/learning.js"></script>
-  <link rel="stylesheet" href="../public_html/resource/css/app/common/learning.css">
+  <script src="../public_html/resource/js/app/v1/jquery-1.11.1.min.js"></script>
+  <script src="../public_html/resource/js/app/v1/learning.js"></script>
+  <link rel="stylesheet" href="../public_html/resource/css/app/v1/learning.css">
 </head>
 
 <body>
@@ -18,7 +18,7 @@
       <div class="con">
         <div class="btn-wrap">
           <button class="btn btn-icnOnly btn-close">
-            <img src="../public_html/resource/images/learning/icn-close-black.svg" alt="back to app">
+            <img src="../public_html/resource/images/app/v1/learning/icn-close-black.svg" alt="back to app">
           </button>
         </div>
       </div>
@@ -34,7 +34,7 @@
             <li><button class="btn btn-noStyle">5</button></li>
           </ul>
           <button class="btn btn-noStyle flex questionInfo">
-            <img src="../public_html/resource/images/learning/img-question.svg" alt="#">
+            <img src="../public_html/resource/images/app/v1/learning/img-question.svg" alt="#">
             <span>Listen to the sentence, then unscramble the words in the sentence!</span>
           </button>
           <!-- 지시문 클릭 시 재생되는 안내 음원 -->
@@ -44,7 +44,7 @@
           <div id="container_0" class="act solved" name="container" act_num="0" data-actnum="0" data-answer="A million miles away your signal in the distance">
             <!-- 제출 후 container 첫번째 자식으로 추가됨. 정답일 경우 result non red 가 result pass green, img-wrong.svg 가 img-correct.svg 가 됩니다. -->
             <div class="result non red">
-              <img src="../public_html/resource/images/learning/img-wrong.svg" alt="wrong">
+              <img src="../public_html/resource/images/app/v1/learning/img-wrong.svg" alt="wrong">
               <p>A million miles away your signal in the distance</p>
             </div>
             <div class="question-area">
@@ -85,7 +85,7 @@
                 </li>
               </ul>
               <button class="btn btn-icnOnly btn-reset">
-                <img id="reset_0" src="../public_html/resource/images/learning/icn-reset.svg" alt="reset">
+                <img id="reset_0" src="../public_html/resource/images/app/v1/learning/icn-reset.svg" alt="reset">
               </button>
             </div>
           </div>
@@ -128,23 +128,23 @@
                 </li>
               </ul>
               <button class="btn btn-icnOnly btn-reset">
-                <img id="reset_1" src="../public_html/resource/images/learning/icn-reset.svg" alt="reset">
+                <img id="reset_1" src="../public_html/resource/images/app/v1/learning/icn-reset.svg" alt="reset">
               </button>
             </div>
           </div>
         </div>
         <div class="contents-bottom">
           <button class="btn btn-icnOnly btn-audio">
-            <img src="../public_html/resource/images/learning/icn-headPhone.svg" alt="play">
+            <img src="../public_html/resource/images/app/v1/learning/icn-headPhone.svg" alt="play">
             <span class="loading"><span></span><span></span><span></span></span>
           </button>
           <button class="btn btn-big act">Submit</button>
           <div id="btn_direction_1" class="btn-wrap">
             <button class="btn btn-icnOnly btn-prev">
-              <img src="../public_html/resource/images/learning/icn-arrow.svg" alt="prev">
+              <img src="../public_html/resource/images/app/v1/learning/icn-arrow.svg" alt="prev">
             </button>
             <button class="btn btn-icnOnly btn-next act">
-              <img src="../public_html/resource/images/learning/icn-arrow.svg" alt="next">
+              <img src="../public_html/resource/images/app/v1/learning/icn-arrow.svg" alt="next">
             </button>
           </div>
         </div>
@@ -156,14 +156,14 @@
         <div class="con">
           <div class="btn-wrap">
             <button class="btn btn-icnOnly btn-close">
-              <img src="../public_html/resource/images/learning/icn-close-white.svg" alt="close">
+              <img src="../public_html/resource/images/app/v1/learning/icn-close-white.svg" alt="close">
             </button>
           </div>
         </div>
       </div>
-      <div class="popup-exit">
-        <h2 class="exit-title">Exit Listening</h2>
-        <p class="exit-text">Are you sure want to exit the Listening?<br>Your answers will not be saved.</p>
+      <div class="popup">
+        <h2 class="title">Exit Listening</h2>
+        <p class="text">Are you sure want to exit the Listening?<br>Your answers will not be saved.</p>
         <div class="btn-wrap">
           <button class="btn btn-no">No</button>
           <a href="#" class="btn btn-ok">Ok</a>
