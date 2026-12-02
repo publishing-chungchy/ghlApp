@@ -1175,6 +1175,14 @@
   margin-bottom: 24px;
 }
 
+.mypage:not(.support) .box .alert{
+  padding: 0px 8px;
+  font-size: 1.3rem;
+  color: rgb(var(--color-font-gray));
+  line-height: 1.4;
+  pointer-events: none;
+}
+
 .mypage.myprofile.edit .chara > span {
   display: block;
   margin-bottom: 4px;
@@ -2740,8 +2748,8 @@ body:has(.certificate-view) {
   box-shadow: none;
 }
 
-.bookinfo .inner .activity-wrap .btn-wrap .btn.disabled{
-  pointer-events: inherit;
+.bookinfo .inner .activity-wrap .btn-wrap .btn.gray{
+  opacity: 0.4;
 }
 
 .bookinfo .inner .activity-wrap .btn-wrap .btn.btn-noStyle {
