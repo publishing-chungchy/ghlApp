@@ -100,7 +100,7 @@ $(document).ready(function () {
   // 인증서 페이지: 전달받은 뱃지 이미지를 카드 앞면에 표시
   const rewardImg = new URLSearchParams(window.location.search).get("img");
   if (rewardImg) {
-    $(".reward.certificate .card-front .chara-img").attr({ src: "./public_html/resource/images/reward/" + rewardImg.split("/").pop(), alt: rewardImg });
+    $(".reward.certificate .card-front .chara-img").attr({ src: "./public_html/resource/images/app/v1/reward/" + rewardImg.split("/").pop(), alt: rewardImg });
   }
 
   // 보상 카드: 클릭으로 앞뒤 전환

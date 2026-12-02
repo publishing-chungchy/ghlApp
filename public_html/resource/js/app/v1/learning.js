@@ -160,7 +160,7 @@ $(document).ready(function () {
     const showResult = function ($container, isCorrect) {
       const $result = $("<div class='result'></div>").addClass(isCorrect ? "pass green" : "non red");
       $result.append($("<img>").attr({
-        src: "../public_html/resource/images/learning/" + (isCorrect ? "img-correct.svg" : "img-wrong.svg"),
+        src: "../public_html/resource/images/app/v1/learning/" + (isCorrect ? "img-correct.svg" : "img-wrong.svg"),
         alt: isCorrect ? "correct" : "wrong"
       }));
       $result.append($("<p></p>").text($container.data("answer") || ""));

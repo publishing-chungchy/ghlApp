@@ -4,8 +4,8 @@
   font-display: swap;
   src:
     local("Montserrat Black"),
-    url("../../../fonts/Montserrat-Black.woff2") format("woff2"),
-    url("../../../fonts/Montserrat-Black.woff") format("woff");
+    url("../../../fonts/app/v1/Montserrat-Black.woff2") format("woff2"),
+    url("../../../fonts/app/v1/Montserrat-Black.woff") format("woff");
 }
 
 @font-face {
@@ -14,8 +14,8 @@
   font-display: swap;
   src:
     local("Montserrat ExtraBold"),
-    url("../../../fonts/Montserrat-ExtraBold.woff2") format("woff2"),
-    url("../../../fonts/Montserrat-ExtraBold.woff") format("woff");
+    url("../../../fonts/app/v1/Montserrat-ExtraBold.woff2") format("woff2"),
+    url("../../../fonts/app/v1/Montserrat-ExtraBold.woff") format("woff");
 }
 
 @font-face {
@@ -24,8 +24,8 @@
   font-display: swap;
   src:
     local("Montserrat Bold"),
-    url("../../../fonts/Montserrat-Bold.woff2") format("woff2"),
-    url("../../../fonts/Montserrat-Bold.woff") format("woff");
+    url("../../../fonts/app/v1/Montserrat-Bold.woff2") format("woff2"),
+    url("../../../fonts/app/v1/Montserrat-Bold.woff") format("woff");
 }
 
 @font-face {
@@ -34,8 +34,8 @@
   font-display: swap;
   src:
     local("Montserrat SemiBold"),
-    url("../../../fonts/Montserrat-SemiBold.woff2") format("woff2"),
-    url("../../../fonts/Montserrat-SemiBold.woff") format("woff");
+    url("../../../fonts/app/v1/Montserrat-SemiBold.woff2") format("woff2"),
+    url("../../../fonts/app/v1/Montserrat-SemiBold.woff") format("woff");
 }
 
 @font-face {
@@ -44,8 +44,8 @@
   font-display: swap;
   src:
     local("Montserrat Medium"),
-    url("../../../fonts/Montserrat-Medium.woff2") format("woff2"),
-    url("../../../fonts/Montserrat-Medium.woff") format("woff");
+    url("../../../fonts/app/v1/Montserrat-Medium.woff2") format("woff2"),
+    url("../../../fonts/app/v1/Montserrat-Medium.woff") format("woff");
 }
 
 @font-face {
@@ -54,8 +54,8 @@
   font-display: swap;
   src:
     local("Montserrat Regular"),
-    url("../../../fonts/Montserrat-Regular.woff2") format("woff2"),
-    url("../../../fonts/Montserrat-Regular.woff") format("woff");
+    url("../../../fonts/app/v1/Montserrat-Regular.woff2") format("woff2"),
+    url("../../../fonts/app/v1/Montserrat-Regular.woff") format("woff");
 }
 
 @font-face {
@@ -64,8 +64,8 @@
   font-display: swap;
   src:
     local("Montserrat Light"),
-    url("../../../fonts/Montserrat-Light.woff2") format("woff2"),
-    url("../../../fonts/Montserrat-Light.woff") format("woff");
+    url("../../../fonts/app/v1/Montserrat-Light.woff2") format("woff2"),
+    url("../../../fonts/app/v1/Montserrat-Light.woff") format("woff");
 }
 
 @font-face {
@@ -74,8 +74,8 @@
   font-display: swap;
   src:
     local("Montserrat ExtraLight"),
-    url("../../../fonts/Montserrat-ExtraLight.woff2") format("woff2"),
-    url("../../../fonts/Montserrat-ExtraLight.woff") format("woff");
+    url("../../../fonts/app/v1/Montserrat-ExtraLight.woff2") format("woff2"),
+    url("../../../fonts/app/v1/Montserrat-ExtraLight.woff") format("woff");
 }
 
 @font-face {
@@ -84,8 +84,8 @@
   font-display: swap;
   src:
     local("Fredoka Bold"),
-    url("../../../fonts/Fredoka-Bold.woff2") format("woff2"),
-    url("../../../fonts/Fredoka-Bold.woff") format("woff");
+    url("../../../fonts/app/v1/Fredoka-Bold.woff2") format("woff2"),
+    url("../../../fonts/app/v1/Fredoka-Bold.woff") format("woff");
 }
 
 @font-face {
@@ -94,8 +94,8 @@
   font-display: swap;
   src:
     local("Fredoka SemiBold"),
-    url("../../../fonts/Fredoka-SemiBold.woff2") format("woff2"),
-    url("../../../fonts/Fredoka-SemiBold.woff") format("woff");
+    url("../../../fonts/app/v1/Fredoka-SemiBold.woff2") format("woff2"),
+    url("../../../fonts/app/v1/Fredoka-SemiBold.woff") format("woff");
 }
 
 @font-face {
@@ -104,8 +104,8 @@
   font-display: swap;
   src:
     local("Fredoka Medium"),
-    url("../../../fonts/Fredoka-Medium.woff2") format("woff2"),
-    url("../../../fonts/Fredoka-Medium.woff") format("woff");
+    url("../../../fonts/app/v1/Fredoka-Medium.woff2") format("woff2"),
+    url("../../../fonts/app/v1/Fredoka-Medium.woff") format("woff");
 }
 
 @font-face {
@@ -114,8 +114,8 @@
   font-display: swap;
   src:
     local("Fredoka Regular"),
-    url("../../../fonts/Fredoka-Regular.woff2") format("woff2"),
-    url("../../../fonts/Fredoka-Regular.woff") format("woff");
+    url("../../../fonts/app/v1/Fredoka-Regular.woff2") format("woff2"),
+    url("../../../fonts/app/v1/Fredoka-Regular.woff") format("woff");
 }
 
 @font-face {
@@ -124,8 +124,8 @@
   font-display: swap;
   src:
     local("Fredoka Light"),
-    url("../../../fonts/Fredoka-Light.woff2") format("woff2"),
-    url("../../../fonts/Fredoka-Light.woff") format("woff2");
+    url("../../../fonts/app/v1/Fredoka-Light.woff2") format("woff2"),
+    url("../../../fonts/app/v1/Fredoka-Light.woff") format("woff2");
 }
 
 :root{
@@ -399,7 +399,7 @@ label.label-check .checkBox {
   justify-content: center;
   width: 20px;
   height: 20px;
-  background-image: url("../../../images/icn-check.svg");
+  background-image: url("../../../images/app/v1/icn-check.svg");
   background-size: 100%;
   background-position: center;
 }
@@ -410,7 +410,7 @@ label.label-tag:has(input[type="checkbox"]:checked) {
 }
 
 label.label-check input[type="checkbox"]:checked + .checkBox {
-  background-image: url("../../../images/icn-check+act.svg");
+  background-image: url("../../../images/app/v1/icn-check+act.svg");
 }
 
 .check-box {
@@ -1163,12 +1163,12 @@ label.label-check input[type="checkbox"]:checked + .checkBox {
 }
 
 .listening.startP{
-  background-image: url(../../../images/learning/listening-BG01.png);
+  background-image: url(../../../images/app/v1/learning/listening-BG01.png);
 }
 
 .listening.question,
 .listening.results{
-  background-image: url(../../../images/learning/listening-BG02.png);
+  background-image: url(../../../images/app/v1/learning/listening-BG02.png);
 }
 /* listening end */
 
@@ -1180,12 +1180,12 @@ label.label-check input[type="checkbox"]:checked + .checkBox {
 }
 
 .thinking.startP{
-  background-image: url(../../../images/learning/thinking-BG01.png);
+  background-image: url(../../../images/app/v1/learning/thinking-BG01.png);
 }
 
 .thinking.question,
 .thinking.results{
-  background-image: url(../../../images/learning/thinking-BG02.png);
+  background-image: url(../../../images/app/v1/learning/thinking-BG02.png);
 }
 
 /** question **/
@@ -1288,12 +1288,12 @@ label.label-check input[type="checkbox"]:checked + .checkBox {
 }
 
 .quiz.startP{
-  background-image: url(../../../images/learning/quiz-BG01.png);
+  background-image: url(../../../images/app/v1/learning/quiz-BG01.png);
 }
 
 .quiz.question,
 .quiz.results{
-  background-image: url(../../../images/learning/quiz-BG02.png);
+  background-image: url(../../../images/app/v1/learning/quiz-BG02.png);
 }
 
 .quiz.startP .contensts .btn-wrap .btn-big{
@@ -1512,12 +1512,12 @@ label.label-check input[type="checkbox"]:checked + .checkBox {
 }
 
 .speaking.startP{
-  background-image: url(../../../images/learning/speaking-BG01.png);
+  background-image: url(../../../images/app/v1/learning/speaking-BG01.png);
 }
 
 .speaking.question,
 .speaking.results{
-  background-image: url(../../../images/learning/speaking-BG02.png);
+  background-image: url(../../../images/app/v1/learning/speaking-BG02.png);
 }
 
 .speaking.startP .contensts .btn-wrap .btn-big,
@@ -1772,12 +1772,12 @@ label.label-check input[type="checkbox"]:checked + .checkBox {
 }
 
 .bookReport.startP{
-  background-image: url(../../../images/learning/bookReport-BG01.png);
+  background-image: url(../../../images/app/v1/learning/bookReport-BG01.png);
 }
 
 .bookReport.question,
 .bookReport.results{
-  background-image: url(../../../images/learning/bookReport-BG02.png);
+  background-image: url(../../../images/app/v1/learning/bookReport-BG02.png);
 }
 
 /** question **/

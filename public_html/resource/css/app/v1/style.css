@@ -415,7 +415,7 @@
   width: 100%;
   height: 100%;
   background-color: rgba(0, 0, 0, 0.6);
-  background-image: url(../../../images/img-next.svg);
+  background-image: url(../../../images/app/v1/img-next.svg);
   background-position: center;
   background-repeat: no-repeat;
   background-size: 84px;
@@ -444,7 +444,7 @@
   width: 100%;
   margin-bottom: 15px;
   padding: 15px;
-  background-image: url(../../../images/img-magazineBG.svg);
+  background-image: url(../../../images/app/v1/img-magazineBG.svg);
   background-size: cover;
 }
 
@@ -458,7 +458,7 @@
 /** library - videos **/
 .library.videos .color-box {
   height: 100%;
-  background-image: url(../../../images/img-videoRightBg.svg);
+  background-image: url(../../../images/app/v1/img-videoRightBg.svg);
   background-position: center;
   background-size: cover;
 }
@@ -751,11 +751,11 @@
 }
 
 .library.assignment.detail .con .tab-contents ul li.correct::before {
-  background-image: url(../../../images/img-correct.svg);
+  background-image: url(../../../images/app/v1/img-correct.svg);
 }
 
 .library.assignment.detail .con .tab-contents ul li.wrong::before {
-  background-image: url(../../../images/img-wrong.svg);
+  background-image: url(../../../images/app/v1/img-wrong.svg);
 }
 
 .library.assignment.detail .con .tab-contents ul li p.num {
@@ -1020,31 +1020,31 @@
 }
 
 .mypage.myprofile .profile-options .myLevel .flex li.lv1_2 button {
-  background-image: url(../../../images/icn-level1-2.svg);
+  background-image: url(../../../images/app/v1/icn-level1-2.svg);
 }
 
 .mypage.myprofile .profile-options .myLevel .flex li.lv3_8 button {
-  background-image: url(../../../images/icn-level3-8.svg);
+  background-image: url(../../../images/app/v1/icn-level3-8.svg);
 }
 
 .mypage.myprofile .profile-options .myLevel .flex li.lv9_14 button {
-  background-image: url(../../../images/icn-level9-14.svg);
+  background-image: url(../../../images/app/v1/icn-level9-14.svg);
 }
 
 .mypage.myprofile .profile-options .myLevel .flex li.lv15_20 button {
-  background-image: url(../../../images/icn-level15-20.svg);
+  background-image: url(../../../images/app/v1/icn-level15-20.svg);
 }
 
 .mypage.myprofile .profile-options .myLevel .flex li.lv21_26 button {
-  background-image: url(../../../images/icn-level21-26.svg);
+  background-image: url(../../../images/app/v1/icn-level21-26.svg);
 }
 
 .mypage.myprofile .profile-options .myLevel .flex li.lv27_30 button {
-  background-image: url(../../../images/icn-level27-30.svg);
+  background-image: url(../../../images/app/v1/icn-level27-30.svg);
 }
 
 .mypage.myprofile .profile-options .myLevel .flex li[class*="lv"] > button.gray {
-  background-image: url(../../../images/icn-level-gray.svg);
+  background-image: url(../../../images/app/v1/icn-level-gray.svg);
   opacity: 0.5;
 }
 
@@ -1451,7 +1451,7 @@
   padding: 15px;
   border-radius: 12px;
   background-color: rgb(var(--color-white));
-  background-image: url(../../../images/icn-link.svg);
+  background-image: url(../../../images/app/v1/icn-link.svg);
   background-position: top 14px right 10px;
   box-shadow: 0px 4px 8px rgb(var(--color-shadow));
   line-height: 1.6;
@@ -1768,7 +1768,7 @@
 .wrap:has(.reward.rewardDetail) {
   height: calc(100dvh - env(safe-area-inset-bottom));
   background-color: #eef0ff;
-  background-image: url(../../../images/reward/img-charaUnlock+patton.svg);
+  background-image: url(../../../images/app/v1/reward/img-charaUnlock+patton.svg);
   background-position: center top;
   background-size: cover;
 }
@@ -2075,7 +2075,7 @@ body:has(.certificate-view) {
 .wrap:has(.levelTest) {
   height: 100dvh;
   padding: 0;
-  background-image: url(../../../images/img-levelTest+BG.png);
+  background-image: url(../../../images/app/v1/img-levelTest+BG.png);
   background-position: center bottom;
   background-size: 100%;
 }
@@ -2349,7 +2349,7 @@ body:has(.certificate-view) {
 
 /** level test - level up **/
 .levelTest.levelUP {
-  background-image: url(../../../images/img-levelUP-BG.png);
+  background-image: url(../../../images/app/v1/img-levelUP-BG.png);
   background-position: center bottom;
   background-size: cover;
 }
@@ -2504,7 +2504,7 @@ body:has(.certificate-view) {
   flex-shrink: 0;
   width: 78px;
   height: 84px;
-  background-image: url(../../../images/icn-level3-8.svg);
+  background-image: url(../../../images/app/v1/icn-level3-8.svg);
   background-position: center;
   font-size: 3.6rem;
 }
@@ -2833,7 +2833,7 @@ body:has(.certificate-view) {
 .download .menu-select select {
   width: auto;
   padding: 10px 16px 10px 0;
-  background-image: url("../../../images/icn-menuArrow.svg");
+  background-image: url("../../../images/app/v1/icn-menuArrow.svg");
   background-position: right center;
   background-size: 10px auto;
   cursor: pointer;
